@@ -11,7 +11,7 @@
 
 | Check | Passed? | What I read |
 | --- | --- | --- |
-| 1. Git and GitHub | Partial | Fork and clone done. Commit (`step-00: readiness check`), tag `step-00-done` and push done in GitHub Desktop after this file was written. |
+| 1. Git and GitHub | Yes | Fork and clone done. Commit `step-00: readiness check` (`acc1293`) and the tag `step-00-done` (on the latest commit `b13e799`) are both on the fork, pushed via GitHub Desktop. |
 | 2. The terminal | Yes | None needed (versions and the environment-variable test passed). |
 | 3. Reading TypeScript | Yes | None needed (answered the three `checkStock` questions). |
 | 4. HTTP, JSON and APIs | Yes | None needed (ran curl against the GitHub API; identified 200, content-type JSON, default_branch main, and 404 for a missing repo). |
@@ -21,5 +21,4 @@
 
 ## Gaps to close
 
-- Check 1: commit and push are done. Move `step-00-done` from `f011145` to the step-00 commit `acc1293`, and delete the extra `step-00-done-` tag (in GitHub Desktop, or with git once the CLI is authenticated).
 - Check 7: on Claude Free the local folder cannot be attached and the Code tab is disabled, so the project-folder, plan/approve and permissions parts cannot be completed here. `build-mcp-server` is bundled in `.claude/skills/` and its use (deployment model -> remote server over HTTP) is verified in OpenCode; the same test inside Claude needs the skill added to the Claude account (or a Pro/Max setup with projects).
